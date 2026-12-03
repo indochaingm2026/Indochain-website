@@ -589,5 +589,25 @@ window.IC_ZH = {
   "— we aim to build long-term partnerships and create reliable connections between Indonesia and global markets.": "— 我們致力於建立長期夥伴關係，並在印尼與全球市場之間創造可靠的連結。",
   "“We build long-term partnerships by delivering consistent quality, fair prices, and honest service.”": "“我們透過穩定的品質、公道的價格與誠懇的服務，建立長期夥伴關係。”",
   "← Back to Foundry Materials": "← 返回鑄造材料",
-  "↑ 7% up": "提升 7%"
+  "↑ 7% up": "提升 7%",
+  /* About page — company profile (Dec 2026) */
+  "PT Indochain Global Makmur is an Indonesia-based trading and distribution company and a subsidiary of": "PT Indochain Global Makmur 是一家以印尼為基地的貿易與經銷公司，為",
+  ", Taiwan (見得行股份有限公司).": "（台灣見得行股份有限公司）之子公司。",
+  "Our Background": "公司背景",
+  "The company was founded by Joeshua, who brings more than four years of regional market experience from NCTH. NCTH’s Plus+ products were already well established in China, and during his time at NCTH, Joeshua played a key role in expanding them into Thailand, Vietnam, Malaysia, and the Philippines.": "本公司由 Joeshua 創立，他在 NCTH 累積了四年以上的區域市場經驗。NCTH 的 Plus+ 產品早已在中國市場穩固發展，而 Joeshua 任職於 NCTH 期間，在將產品拓展至泰國、越南、馬來西亞與菲律賓市場的過程中扮演了關鍵角色。",
+  "Joeshua saw Indonesia as the next strategic market for foundry and casting materials. He also saw a major opportunity in the country’s agricultural sector: Indonesia is rich in high-quality natural resources such as vanilla, cocoa, spices, and konjac, with the potential to help meet growing worldwide demand. With both opportunities in mind, he had long planned to establish a trading company in Indonesia, and shared that plan with NCTH’s leadership early on.": "Joeshua 看好印尼成為鑄造材料的下一個策略市場，同時也看見當地農業領域的龐大商機：印尼擁有香草、可可、香料與蒟蒻等豐富的優質天然資源，具備滿足全球持續成長需求的潛力。基於這兩大機會，他長久以來便計畫在印尼成立貿易公司，並很早就向 NCTH 經營團隊提出這項規劃。",
+  "In September 2026, PT Indochain Global Makmur was established as a subsidiary of NCTH, combining local market knowledge with NCTH’s proven expertise and international network to serve both industrial customers and global buyers of Indonesian products.": "2026 年 9 月，PT Indochain Global Makmur 正式成立為 NCTH 的子公司，結合在地市場知識與 NCTH 久經驗證的專業及國際網絡，服務工業客戶與全球的印尼產品買家。",
+  "Who We Are": "關於我們",
+  "Backed by the experience, technical expertise, and global business network of our": "憑藉",
+  "Taiwan-based parent company": "位於台灣的母公司",
+  ", we connect trusted suppliers with customers in Indonesia and international markets. We are committed to reliable sourcing, consistent product quality, and professional service.": "的經驗、技術專業與全球商業網絡，我們連結值得信賴的供應商與印尼及國際市場的客戶，並致力於提供可靠的採購來源、穩定的產品品質與專業的服務。",
+  "Our Business": "業務範疇",
+  "We serve a wide range of industries through two core business areas:": "我們透過兩大核心業務領域服務多元產業：",
+  "Industrial Materials:": "工業材料：",
+  "foundry & casting materials, refractory products, industrial chemicals, and other specialized industrial materials. As part of the NCTH group, we are also the authorized distributor of": "鑄造材料、耐火材料、工業化學品及其他特殊工業材料。作為 NCTH 集團的一員，我們也是",
+  "products in Indonesia, offering local customers trusted solutions backed by NCTH’s technical expertise.": "產品在印尼的授權經銷商，為在地客戶提供以 NCTH 技術專業為後盾的可靠解決方案。",
+  "Agricultural & Food Products:": "農產品與食品：",
+  "selected agricultural and food products, including vanilla beans, cocoa, spices, konjac, and lobster; processed products such as konjac rice, corn rice, and cassava rice; and other Indonesian-origin products for domestic and export markets.": "精選農產品與食品，包括香草豆、可可、香料、蒟蒻與龍蝦；蒟蒻米、玉米米與木薯米等加工產品；以及其他供應內銷與外銷市場的印尼原產產品。",
+  "Our Commitment": "我們的承諾",
+  "We are dedicated to building long-term partnerships and creating reliable trade connections between Indonesia and global markets.": "我們致力於建立長期合作夥伴關係，在印尼與全球市場之間打造可靠的貿易連結。"
 };
